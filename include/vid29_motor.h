@@ -1,8 +1,9 @@
 /**
- * VID29-02 stepper motor characteristics - MEASURED, not datasheet-guessed.
+ * VID29-05 stepper motor characteristics - MEASURED, not datasheet-guessed.
  *
- * Shared by every gauge panel driving a VID29-02 (BKA30D family) needle:
+ * Shared by every gauge panel driving a VID29-05 needle:
  * EPU fuel, hydraulic pressure, and any future airspeed / altitude gauge.
+ * Not the fuel totalizer: its BKA30D-R5C is dual-shaft with no internal stops.
  *
  * Everything here was established on hardware on 2026-08-31 against a real
  * gauge face. Values that are inferred rather than measured say so.
@@ -14,7 +15,7 @@
  * written by copying the previous one, and each inherited motor constants
  * that had never been checked against hardware:
  *
- *   - the motor was documented as a VID28-05; it is a VID29-02
+ *   - the motor was documented as a VID28-05; it is a VID29-05
  *   - STEPS_PER_REVOLUTION was 945, but 945 steps is the 315-degree SWEEP.
  *     A full revolution would be 1080 steps, so every reported angle was
  *     inflated by 360/315

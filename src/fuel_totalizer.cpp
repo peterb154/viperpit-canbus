@@ -9,8 +9,8 @@
  * - GPIO1-2: CAN bus (RX/TX) - PCB hardwired
  * - GPIO3: Backlight PWM (25 kHz, 8-bit, 50% brightness) - PCB hardwired
  * - GPIO4-5: I2C (SDA/SCL) for SSD1306 OLED (0.91", 128x32)
- * - GPIO35-38: Stepper 1 (forward fuel) - VID29-02 4-wire coil control
- * - GPIO39-42: Stepper 2 (aft fuel) - VID29-02 4-wire coil control
+ * - GPIO35-38: Stepper 1 (forward fuel) - BKA30D-R5C 4-wire coil control
+ * - GPIO39-42: Stepper 2 (aft fuel) - BKA30D-R5C 4-wire coil control
  *
  * CAN Bus Integration (DBC-driven):
  * - FUEL_QTY message (0x415): 6 bytes with fuel_fwd, fuel_aft, fuel_total signals
@@ -23,8 +23,8 @@
  * - Right-justified with 4px margin
  *
  * Calibration:
- * - Fuel scale: 0-4100 lbs across 269.71° rotation (708 steps)
- * - Hardware stop at position 0 (absolute reference)
+ * - Fuel scale: 0-4100 lbs across 236° rotation (708 steps)
+ * - Hardware stop (pin in the gauge face) at position 0 (absolute reference)
  * - Zero mark at 92 steps from stop
  * - Full scale (4100 lbs) at 800 steps from stop
  *
@@ -127,11 +127,10 @@ uint8_t backlightBrightness = BACKLIGHT_DEFAULT_BRIGHTNESS;
 // Fuel Gauge Configuration
 // ========================================
 
-// VID29-02: 1/3 degree per step (datasheet). 945 steps is the motor's full
-// 315-degree sweep - NOT one revolution, which would be 1080 steps. The old
-// name said "per revolution" and inflated every reported angle by 360/315.
+// BKA30D-R5C (VID28-05): 1/3 degree per step, continuous rotation. It has no
+// internal stops; a pin in the gauge face is the stop.
 #define DEGREES_PER_STEP (1.0f / 3.0f)
-#define STEPS_FULL_SWEEP 945          // 315 degrees, stop to stop
+#define STEPS_PER_REVOLUTION 1080
 
 // Fuel scale: 0-4100 lbs (CALIBRATED VALUES)
 #define MAX_FUEL_LBS 4100.0f
@@ -145,7 +144,7 @@ uint8_t backlightBrightness = BACKLIGHT_DEFAULT_BRIGHTNESS;
 #define STEPS_FULL_SCALE (FULL_SCALE_OFFSET_STEPS - ZERO_OFFSET_STEPS)  // 708 steps
 
 // Calculate actual rotation degrees from measured steps
-#define MAX_ROTATION_DEGREES ((STEPS_FULL_SCALE * DEGREES_PER_STEP))  // 269.71°
+#define MAX_ROTATION_DEGREES ((STEPS_FULL_SCALE * DEGREES_PER_STEP))  // 236°
 
 // Extended range for manual control (allow movement beyond normal range)
 #define EXTENDED_STEPS (STEPS_FULL_SCALE + BACKSTOP_STEPS)
@@ -440,7 +439,7 @@ void setup() {
     Serial.printf("\nConfiguration:\n");
     Serial.printf("  Fuel scale: 0-%d lbs\n", (int)MAX_FUEL_LBS);
     Serial.printf("  Rotation: %.2f degrees\n", MAX_ROTATION_DEGREES);
-    Serial.printf("  Steps: %d (of %d per revolution)\n", (int)STEPS_FULL_SCALE, STEPS_FULL_SWEEP);
+    Serial.printf("  Steps: %d (of %d per revolution)\n", (int)STEPS_FULL_SCALE, STEPS_PER_REVOLUTION);
     Serial.printf("  Extended range: %d steps for manual control\n", EXTENDED_STEPS);
     Serial.println();
 

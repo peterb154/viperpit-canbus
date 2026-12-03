@@ -1,6 +1,6 @@
 # Fuel Totalizer Calibration Guide
 
-This guide describes how to calibrate the F-16 fuel totalizer gauge with VID28-05 (BKA30D-R5C) stepper motors.
+This guide describes how to calibrate the F-16 fuel totalizer gauge with a BKA30D-R5C (VID28-05) dual-shaft stepper motor.
 
 ## Overview
 
@@ -9,9 +9,9 @@ The fuel totalizer uses a **hardware stop** as the absolute reference point. The
 ## Hardware Components
 
 - **ESP32-S3** controller
-- **2x VID28-05 stepper motors** (945 steps/360°)
+- **1x BKA30D-R5C (VID28-05) dual-shaft stepper** (1080 steps/360°, no internal stops)
 - **0.91" SSD1306 OLED display** (128x32, I2C)
-- **Hardware stop** (physical mechanical limit below zero mark)
+- **Hardware stop** (a pin melted into the gauge face below the zero mark)
 
 ## GPIO Pinout
 
@@ -68,7 +68,7 @@ Use serial commands to manually position the needles:
 
 **Serial Output Example:**
 ```
-FWD: 92 steps (35.05°, 526 lbs)
+FWD: 92 steps (30.67°, 526 lbs)
 ```
 
 ### Step 4: Measure Zero Position
@@ -82,8 +82,8 @@ FWD: 92 steps (35.05°, 526 lbs)
 **Example Output:**
 ```
 --- Current Positions ---
-FWD: 92 steps = 35.05° = 526 lbs
-AFT: 92 steps = 35.05° = 526 lbs
+FWD: 92 steps = 30.67° = 526 lbs
+AFT: 92 steps = 30.67° = 526 lbs
 TOTAL: 1052 lbs
 ------------------------
 ```
@@ -101,8 +101,8 @@ The step count you need is: **92 steps**
 **Example Output:**
 ```
 --- Current Positions ---
-FWD: 800 steps = 304.76° = 4572 lbs
-AFT: 800 steps = 304.76° = 4572 lbs
+FWD: 800 steps = 266.67° = 4572 lbs
+AFT: 800 steps = 266.67° = 4572 lbs
 TOTAL: 9144 lbs
 ------------------------
 ```
@@ -156,7 +156,7 @@ Power cycle several times and verify:
 #define ZERO_OFFSET_STEPS 92         // Steps from hardware stop to 0 lbs
 #define FULL_SCALE_OFFSET_STEPS 800  // Steps from hardware stop to 4100 lbs
 #define STEPS_FULL_SCALE 708         // Calculated: 800 - 92 = 708 steps for full range
-#define MAX_ROTATION_DEGREES 269.71° // Calculated: (708 * 360°) / 945 steps
+#define MAX_ROTATION_DEGREES 236.0°   // Calculated: 708 steps * 1/3° per step
 ```
 
 ### How It Works
@@ -260,4 +260,4 @@ If calibration issues persist:
 
 **Last Updated**: 2025-11-02
 **Firmware Version**: 1.0
-**Hardware**: ESP32-S3 + VID28-05 steppers + SSD1306 OLED
+**Hardware**: ESP32-S3 + BKA30D-R5C stepper + SSD1306 OLED

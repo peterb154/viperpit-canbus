@@ -311,7 +311,7 @@ if (message.identifier == VIPER_FUEL_QTY_FRAME_ID) {
 - Uses IndicatorReceiver for unified CAN message handling
 - Receives FUEL_QTY message (`VIPER_FUEL_QTY_FRAME_ID`) with fuel_fwd, fuel_aft, fuel_total signals
 - Automatic panel backlight handling via IndicatorReceiver
-- Controls 2x VID28-05 stepper motors (GPIO35-42) - 945 steps/360°
+- Controls 1x BKA30D-R5C (VID28-05) dual-shaft stepper (GPIO35-42) - 1080 steps/360°, no internal stops; a pin in the face is the stop
 - Drives 0.91" SSD1306 OLED display (GPIO4/5 I2C) with right-justified fuel total
 - Hardware stop-based homing for absolute position reference
 - Calibrated range: 0-4100 lbs per tank (ZERO_OFFSET_STEPS=92, FULL_SCALE_OFFSET_STEPS=800)
@@ -943,9 +943,9 @@ struct SwitchMapping {
 - Ensures button/Pico numbers are in valid ranges
 - See [scripts/validate_switch_routing.py](scripts/validate_switch_routing.py)
 
-## Stepper Gauges (VID29-02)
+## Stepper Gauges (VID29-05)
 
-Analog gauges use VID29-02 stepper motors driven directly from ESP32 GPIO.
+Analog gauges use VID29-05 stepper motors driven directly from ESP32 GPIO.
 Measured characteristics live in [include/vid29_motor.h](include/vid29_motor.h)
 - use those constants rather than re-deriving them:
 

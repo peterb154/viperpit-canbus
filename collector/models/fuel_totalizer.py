@@ -4,7 +4,7 @@ Fuel Totalizer CAN encoder.
 CAN Address: 0x415 (FUEL_QTY) - from DBC
 Format: 6 bytes (3x uint16, little-endian) - from DBC
 
-Controls dual VID28-05 stepper motor gauges displaying forward and aft fuel tank levels.
+Controls a BKA30D-R5C (VID28-05) dual-shaft stepper gauge displaying forward and aft fuel tank levels.
 """
 
 from typing import TYPE_CHECKING

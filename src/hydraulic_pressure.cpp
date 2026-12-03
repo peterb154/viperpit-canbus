@@ -7,8 +7,8 @@
  * - ESP32-S3 DevKit C-1
  * - GPIO1-2: CAN bus (RX/TX) - PCB hardwired
  * - GPIO3: Backlight PWM (5 kHz, 8-bit) - PCB hardwired
- * - GPIO4-7:  Stepper A (system A) - VID29-02, coils (4,5) and (6,7)
- * - GPIO15-18: Stepper B (system B) - VID29-02, coils (15,16) and (17,18)
+ * - GPIO4-7:  Stepper A (system A) - VID29-05, coils (4,5) and (6,7)
+ * - GPIO15-18: Stepper B (system B) - VID29-05, coils (15,16) and (17,18)
  *
  * CAN Bus Integration (DBC-driven):
  * - HYDRAULIC_PRESSURE (0x414): 4 bytes, hyd_pressure_a / hyd_pressure_b

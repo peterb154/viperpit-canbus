@@ -4,7 +4,7 @@ EPU Fuel CAN encoder.
 CAN Address: 0x413 (EPU_FUEL) - from DBC
 Format: 2 bytes (uint16, little-endian) - from DBC
 
-Controls single VID28-05 stepper motor gauge displaying EPU fuel percentage.
+Controls single VID29-05 stepper motor gauge displaying EPU fuel percentage.
 """
 
 from typing import TYPE_CHECKING

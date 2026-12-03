@@ -7,7 +7,7 @@
  * - ESP32-S3 DevKit C-1
  * - GPIO1-2: CAN bus (RX/TX) - PCB hardwired
  * - GPIO3: Backlight PWM (5 kHz, 8-bit) - PCB hardwired
- * - GPIO4-7: Stepper motor - VID29-02 4-wire coil control
+ * - GPIO4-7: Stepper motor - VID29-05 4-wire coil control
  *
  * CAN Bus Integration (DBC-driven):
  * - EPU_FUEL message (0x413): 2 bytes with epu_fuel_percent signal (0-10000 = 0-100%)
@@ -126,7 +126,7 @@ void handleEpuData(uint16_t canId, const uint8_t* data, uint8_t len) {
 #define DEGREES_PER_STEP VID29_DEGREES_PER_STEP
 #define STEPS_FULL_SWEEP VID29_STEPS_FULL_SWEEP
 
-// EPU fuel scale: 0-100% (CALIBRATION VALUES - TO BE DETERMINED)
+// EPU fuel scale: 0-100% (calibration below)
 #define MAX_EPU_PERCENT 100.0f
 
 // CALIBRATED on hardware 2026-08-31, measured against the gauge face.
@@ -548,9 +548,8 @@ void setup() {
     Serial.printf("\nConfiguration:\n");
     Serial.printf("  EPU fuel scale: 0-%.0f%%\n", MAX_EPU_PERCENT);
     Serial.printf("  Rotation: %.2f degrees\n", MAX_ROTATION_DEGREES);
-    Serial.printf("  Steps: %d (of %d per revolution)\n", STEPS_FULL_SCALE, STEPS_FULL_SWEEP);
+    Serial.printf("  Steps: %d (of %d full sweep)\n", STEPS_FULL_SCALE, STEPS_FULL_SWEEP);
     Serial.printf("  Extended range: %d steps for manual control\n", EXTENDED_STEPS);
-    Serial.printf("  ⚠️  CALIBRATION REQUIRED - FULL_SCALE_OFFSET_STEPS is placeholder!\n");
     Serial.println();
 
     // Drive needle to hardware stop (sets position 0)
