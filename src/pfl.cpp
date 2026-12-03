@@ -1,7 +1,7 @@
 /**
  * F-16 PFL (Pilot Fault List) Display
  *
- * Production firmware for F-16 PFL display panel using 2.8" 8-bit parallel OLED.
+ * Production firmware for F-16 PFL display panel using 3.12" 8-bit parallel OLED.
  * Displays BMS fault messages and system status in standard F-16 format.
  *
  * Hardware:
@@ -10,10 +10,10 @@
  * - GPIO3: Backlight PWM (unused for OLED, PCB hardwired)
  * - GPIO4-7,15-18: 8-bit parallel data bus (D0-D7)
  * - GPIO8: WR (Write strobe)
- * - GPIO9: RESET
- * - GPIO10: CS (Chip Select)
- * - GPIO46: DC (Data/Command)
- * - 2.8" OLED display (256×64 grayscale, 8080 parallel interface)
+ * - GPIO9: DC (Data/Command)
+ * - GPIO10: RESET
+ * - GPIO11: CS (Chip Select)
+ * - 3.12" OLED display (256×64 grayscale, 8080 parallel interface)
  *
  * CAN Bus Integration:
  * - DBC-driven message reception (see viper-pit-canbus.dbc for message definitions)
