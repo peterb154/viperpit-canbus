@@ -1,0 +1,25 @@
+# Build outputs
+.pio
+.venv
+.ruff_cache
+__pycache__
+*.egg-info
+dist/
+build/
+
+# Environment files
+.env
+
+# VSCode - exclude all, then include only shared project files
+.vscode/
+!.vscode/extensions.json
+
+# Claude Code local settings
+.claude/settings.local.json
+
+*.drawio.bkp
+
+# Generated; contains Wi-Fi and OTA passwords
+compile_commands.json
+# Comes with Falcon BMS
+lib/FlightData.h

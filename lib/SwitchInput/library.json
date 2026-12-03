@@ -1,0 +1,20 @@
+{
+  "name": "SwitchInput",
+  "version": "1.0.0",
+  "description": "Unified switch input handling for F-16 cockpit panels. Supports basic switches, encoders, 3-position switches, and momentary buttons with automatic CAN transmission.",
+  "keywords": "switch, encoder, can, canbus, twai",
+  "authors": [
+    {
+      "name": "Viper Pit Project"
+    }
+  ],
+  "dependencies": [
+    {
+      "name": "Encoder",
+      "authors": "Paul Stoffregen",
+      "version": "^1.4.4"
+    }
+  ],
+  "frameworks": "arduino",
+  "platforms": "espressif32"
+}

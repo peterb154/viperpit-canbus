@@ -1,0 +1,343 @@
+VERSION ""
+
+
+NS_ :
+	NS_DESC_
+	CM_
+	BA_DEF_
+	BA_
+	VAL_
+	CAT_DEF_
+	CAT_
+	FILTER
+	BA_DEF_DEF_
+	EV_DATA_
+	ENVVAR_DATA_
+	SGTYPE_
+	SGTYPE_VAL_
+	BA_DEF_SGTYPE_
+	BA_SGTYPE_
+	SIG_TYPE_REF_
+	VAL_TABLE_
+	SIG_GROUP_
+	SIG_VALTYPE_
+	SIGTYPE_VALTYPE_
+	BO_TX_BU_
+	BA_DEF_REL_
+	BA_REL_
+	BA_SGTYPE_REL_
+	SG_MUL_VAL_
+
+BS_:
+
+BU_: PythonCollector MasterESP32 CautionPanel FuelTotalizer PFLDisplay ConsolePanels PicoJoystick
+
+BO_ 256 CAUTION_PANEL: 4 MasterESP32
+ SG_ FLCS_FAULT : 0|1@1+ (1,0) [0|1] "" CautionPanel
+ SG_ ENGINE_FAULT : 1|1@1+ (1,0) [0|1] "" CautionPanel
+ SG_ AVIONICS_FAULT : 2|1@1+ (1,0) [0|1] "" CautionPanel
+ SG_ SEAT_NOT_ARMED : 3|1@1+ (1,0) [0|1] "" CautionPanel
+ SG_ ELEC_SYS : 4|1@1+ (1,0) [0|1] "" CautionPanel
+ SG_ SEC : 5|1@1+ (1,0) [0|1] "" CautionPanel
+ SG_ EQUIP_HOT : 6|1@1+ (1,0) [0|1] "" CautionPanel
+ SG_ NWS_FAIL : 7|1@1+ (1,0) [0|1] "" CautionPanel
+ SG_ PROBE_HEAT : 8|1@1+ (1,0) [0|1] "" CautionPanel
+ SG_ FUEL_OIL_HOT : 9|1@1+ (1,0) [0|1] "" CautionPanel
+ SG_ RADAR_ALT : 10|1@1+ (1,0) [0|1] "" CautionPanel
+ SG_ ANTI_SKID : 11|1@1+ (1,0) [0|1] "" CautionPanel
+ SG_ CADC : 12|1@1+ (1,0) [0|1] "" CautionPanel
+ SG_ INLET_ICING : 13|1@1+ (1,0) [0|1] "" CautionPanel
+ SG_ IFF : 14|1@1+ (1,0) [0|1] "" CautionPanel
+ SG_ HOOK : 15|1@1+ (1,0) [0|1] "" CautionPanel
+ SG_ STORES_CONFIG : 16|1@1+ (1,0) [0|1] "" CautionPanel
+ SG_ OVERHEAT : 17|1@1+ (1,0) [0|1] "" CautionPanel
+ SG_ NUCLEAR : 18|1@1+ (1,0) [0|1] "" CautionPanel
+ SG_ OXY_LOW : 19|1@1+ (1,0) [0|1] "" CautionPanel
+ SG_ ATF_NOT_ENGAGED : 20|1@1+ (1,0) [0|1] "" CautionPanel
+ SG_ EEC : 21|1@1+ (1,0) [0|1] "" CautionPanel
+ SG_ CABIN_PRESS : 23|1@1+ (1,0) [0|1] "" CautionPanel
+ SG_ FWD_FUEL_LOW : 24|1@1+ (1,0) [0|1] "" CautionPanel
+ SG_ BUC : 25|1@1+ (1,0) [0|1] "" CautionPanel
+ SG_ AFT_FUEL_LOW : 28|1@1+ (1,0) [0|1] "" CautionPanel
+ SG_ TEST_MODE : 31|1@1+ (1,0) [0|1] "" CautionPanel
+
+BO_ 1045 FUEL_QTY: 6 MasterESP32
+ SG_ FuelFwd : 0|16@1+ (1,0) [0|4100] "lbs" FuelTotalizer
+ SG_ FuelAft : 16|16@1+ (1,0) [0|4100] "lbs" FuelTotalizer
+ SG_ FuelTotal : 32|16@1+ (1,0) [0|15000] "lbs" FuelTotalizer
+
+BO_ 1043 EPU_FUEL: 2 MasterESP32
+ SG_ EpuFuelPercent : 0|16@1+ (0.01,0) [0|10000] "%" ConsolePanels
+
+BO_ 1044 HYDRAULIC_PRESSURE: 4 MasterESP32
+ SG_ HydPressureA : 0|16@1+ (1,0) [0|4500] "psi" ConsolePanels
+ SG_ HydPressureB : 16|16@1+ (1,0) [0|4500] "psi" ConsolePanels
+
+BO_ 1280 FUEL_FLOW: 2 MasterESP32
+ SG_ FuelFlowRate : 0|16@1+ (1,0) [0|65535] "lbs/hr" ConsolePanels
+
+BO_ 1281 ENGINE: 8 MasterESP32
+ SG_ Rpm : 0|16@1+ (0.1,0) [0|103] "%" ConsolePanels
+ SG_ Ftit : 16|16@1+ (1,0) [0|1200] "degC" ConsolePanels
+ SG_ NozzlePos : 32|16@1+ (0.1,0) [0|100] "%" ConsolePanels
+ SG_ OilPressure : 48|16@1+ (0.1,0) [0|100] "%" ConsolePanels
+
+BO_ 1568 PFL_LINE1_TEXT1: 8 MasterESP32
+ SG_ Text : 0|64@1+ (1,0) [0|0] "" PFLDisplay
+
+BO_ 1569 PFL_LINE1_TEXT2: 8 MasterESP32
+ SG_ Text : 0|64@1+ (1,0) [0|0] "" PFLDisplay
+
+BO_ 1570 PFL_LINE1_TEXT3: 8 MasterESP32
+ SG_ Text : 0|64@1+ (1,0) [0|0] "" PFLDisplay
+
+BO_ 1571 PFL_LINE1_TEXT4: 8 MasterESP32
+ SG_ Text : 0|64@1+ (1,0) [0|0] "" PFLDisplay
+
+BO_ 1572 PFL_LINE2_TEXT1: 8 MasterESP32
+ SG_ Text : 0|64@1+ (1,0) [0|0] "" PFLDisplay
+
+BO_ 1573 PFL_LINE2_TEXT2: 8 MasterESP32
+ SG_ Text : 0|64@1+ (1,0) [0|0] "" PFLDisplay
+
+BO_ 1574 PFL_LINE2_TEXT3: 8 MasterESP32
+ SG_ Text : 0|64@1+ (1,0) [0|0] "" PFLDisplay
+
+BO_ 1575 PFL_LINE2_TEXT4: 8 MasterESP32
+ SG_ Text : 0|64@1+ (1,0) [0|0] "" PFLDisplay
+
+BO_ 1576 PFL_LINE3_TEXT1: 8 MasterESP32
+ SG_ Text : 0|64@1+ (1,0) [0|0] "" PFLDisplay
+
+BO_ 1577 PFL_LINE3_TEXT2: 8 MasterESP32
+ SG_ Text : 0|64@1+ (1,0) [0|0] "" PFLDisplay
+
+BO_ 1578 PFL_LINE3_TEXT3: 8 MasterESP32
+ SG_ Text : 0|64@1+ (1,0) [0|0] "" PFLDisplay
+
+BO_ 1579 PFL_LINE3_TEXT4: 8 MasterESP32
+ SG_ Text : 0|64@1+ (1,0) [0|0] "" PFLDisplay
+
+BO_ 1580 PFL_LINE4_TEXT1: 8 MasterESP32
+ SG_ Text : 0|64@1+ (1,0) [0|0] "" PFLDisplay
+
+BO_ 1581 PFL_LINE4_TEXT2: 8 MasterESP32
+ SG_ Text : 0|64@1+ (1,0) [0|0] "" PFLDisplay
+
+BO_ 1582 PFL_LINE4_TEXT3: 8 MasterESP32
+ SG_ Text : 0|64@1+ (1,0) [0|0] "" PFLDisplay
+
+BO_ 1583 PFL_LINE4_TEXT4: 8 MasterESP32
+ SG_ Text : 0|64@1+ (1,0) [0|0] "" PFLDisplay
+
+BO_ 1584 PFL_LINE5_TEXT1: 8 MasterESP32
+ SG_ Text : 0|64@1+ (1,0) [0|0] "" PFLDisplay
+
+BO_ 1585 PFL_LINE5_TEXT2: 8 MasterESP32
+ SG_ Text : 0|64@1+ (1,0) [0|0] "" PFLDisplay
+
+BO_ 1586 PFL_LINE5_TEXT3: 8 MasterESP32
+ SG_ Text : 0|64@1+ (1,0) [0|0] "" PFLDisplay
+
+BO_ 1587 PFL_LINE5_TEXT4: 8 MasterESP32
+ SG_ Text : 0|64@1+ (1,0) [0|0] "" PFLDisplay
+
+BO_ 16 CNSL_RT_SNSR_HUD: 5 ConsolePanels
+ SG_ LEFT_HDPT_ON : 0|1@1+ (1,0) [0|1] "" MasterESP32
+ SG_ LEFT_HDPT_OFF : 1|1@1+ (1,0) [0|1] "" MasterESP32
+ SG_ RIGHT_HDPT_ON : 2|1@1+ (1,0) [0|1] "" MasterESP32
+ SG_ RIGHT_HDPT_OFF : 3|1@1+ (1,0) [0|1] "" MasterESP32
+ SG_ FCR_ON : 4|1@1+ (1,0) [0|1] "" MasterESP32
+ SG_ FCR_OFF : 5|1@1+ (1,0) [0|1] "" MasterESP32
+ SG_ RDR_ALT_ON : 6|1@1+ (1,0) [0|1] "" MasterESP32
+ SG_ RDR_ALT_STBY : 7|1@1+ (1,0) [0|1] "" MasterESP32
+ SG_ RDR_ALT_OFF : 8|1@1+ (1,0) [0|1] "" MasterESP32
+ SG_ HUD_VV_VAH : 9|1@1+ (1,0) [0|1] "" MasterESP32
+ SG_ HUD_VAH : 10|1@1+ (1,0) [0|1] "" MasterESP32
+ SG_ HUD_VV_VAH_OFF : 11|1@1+ (1,0) [0|1] "" MasterESP32
+ SG_ HUD_ATT_FPM : 12|1@1+ (1,0) [0|1] "" MasterESP32
+ SG_ HUD_FPM : 13|1@1+ (1,0) [0|1] "" MasterESP32
+ SG_ HUD_ATT_FPM_OFF : 14|1@1+ (1,0) [0|1] "" MasterESP32
+ SG_ HUD_DED_DATA : 15|1@1+ (1,0) [0|1] "" MasterESP32
+ SG_ HUD_PFL : 16|1@1+ (1,0) [0|1] "" MasterESP32
+ SG_ HUD_DED_PFL_OFF : 17|1@1+ (1,0) [0|1] "" MasterESP32
+ SG_ HUD_DEPR_RET_STBY : 18|1@1+ (1,0) [0|1] "" MasterESP32
+ SG_ HUD_DEPR_RET_PRI : 19|1@1+ (1,0) [0|1] "" MasterESP32
+ SG_ HUD_DEPR_RET_OFF : 20|1@1+ (1,0) [0|1] "" MasterESP32
+ SG_ HUD_SPD_CAS : 21|1@1+ (1,0) [0|1] "" MasterESP32
+ SG_ HUD_SPD_TAS : 22|1@1+ (1,0) [0|1] "" MasterESP32
+ SG_ HUD_SPD_GND : 23|1@1+ (1,0) [0|1] "" MasterESP32
+ SG_ HUD_ALT_RADAR : 24|1@1+ (1,0) [0|1] "" MasterESP32
+ SG_ HUD_ALT_BARO : 25|1@1+ (1,0) [0|1] "" MasterESP32
+ SG_ HUD_ALT_OFF : 26|1@1+ (1,0) [0|1] "" MasterESP32
+ SG_ HUD_BRT_DAY : 27|1@1+ (1,0) [0|1] "" MasterESP32
+ SG_ HUD_BRT_AUTO : 28|1@1+ (1,0) [0|1] "" MasterESP32
+ SG_ HUD_BRT_NIGHT : 29|1@1+ (1,0) [0|1] "" MasterESP32
+ SG_ HUD_TEST_STEP : 30|1@1+ (1,0) [0|1] "" MasterESP32
+ SG_ HUD_TEST_ON : 31|1@1+ (1,0) [0|1] "" MasterESP32
+ SG_ HUD_TEST_OFF : 32|1@1+ (1,0) [0|1] "" MasterESP32
+
+BO_ 18 CNSL_RT_LIGHTING: 3 ConsolePanels
+ SG_ LT_PRI_CONSOLES_CW : 0|1@1+ (1,0) [0|1] "" MasterESP32
+ SG_ LT_PRI_CONSOLES_CCW : 1|1@1+ (1,0) [0|1] "" MasterESP32
+ SG_ LT_PRI_CONSOLES_SW : 2|1@1+ (1,0) [0|1] "" MasterESP32
+ SG_ LT_PRI_INS_PNL_CW : 3|1@1+ (1,0) [0|1] "" MasterESP32
+ SG_ LT_PRI_INS_PNL_CCW : 4|1@1+ (1,0) [0|1] "" MasterESP32
+ SG_ LT_PRI_INS_PNL_SW : 5|1@1+ (1,0) [0|1] "" MasterESP32
+ SG_ LT_PRI_DED_CW : 6|1@1+ (1,0) [0|1] "" MasterESP32
+ SG_ LT_PRI_DED_CCW : 7|1@1+ (1,0) [0|1] "" MasterESP32
+ SG_ LT_PRI_DED_SW : 8|1@1+ (1,0) [0|1] "" MasterESP32
+ SG_ LT_FLOOD_CONSOLES_CW : 9|1@1+ (1,0) [0|1] "" MasterESP32
+ SG_ LT_FLOOD_CONSOLES_CCW : 10|1@1+ (1,0) [0|1] "" MasterESP32
+ SG_ LT_FLOOD_CONSOLES_SW : 11|1@1+ (1,0) [0|1] "" MasterESP32
+ SG_ LT_FLOOD_INST_PNL_CW : 12|1@1+ (1,0) [0|1] "" MasterESP32
+ SG_ LT_FLOOD_INST_PNL_CCW : 13|1@1+ (1,0) [0|1] "" MasterESP32
+ SG_ LT_FLOOD_INST_PNL_SW : 14|1@1+ (1,0) [0|1] "" MasterESP32
+ SG_ AIR_TEMP_CW : 15|1@1+ (1,0) [0|1] "" MasterESP32
+ SG_ AIR_TEMP_CCW : 16|1@1+ (1,0) [0|1] "" MasterESP32
+ SG_ AIR_TEMP_SW : 17|1@1+ (1,0) [0|1] "" MasterESP32
+ SG_ MAL_IND_LTS_BRT : 18|1@1+ (1,0) [0|1] "" MasterESP32
+ SG_ MAL_IND_LTS_DIM : 19|1@1+ (1,0) [0|1] "" MasterESP32
+ SG_ AIR_SOURCE_OFF : 20|1@1+ (1,0) [0|1] "" MasterESP32
+ SG_ AIR_SOURCE_NORM : 21|1@1+ (1,0) [0|1] "" MasterESP32
+ SG_ AIR_SOURCE_DUMP : 22|1@1+ (1,0) [0|1] "" MasterESP32
+ SG_ AIR_SOURCE_RAM : 23|1@1+ (1,0) [0|1] "" MasterESP32
+
+BO_ 20 CNSL_RT_ICE_AVIONICS: 5 ConsolePanels
+ SG_ ANTI_ICE_ON : 0|1@1+ (1,0) [0|1] "" MasterESP32
+ SG_ ANTI_ICE_AUTO : 1|1@1+ (1,0) [0|1] "" MasterESP32
+ SG_ ANTI_ICE_OFF : 2|1@1+ (1,0) [0|1] "" MasterESP32
+ SG_ ANT_IFF_UPPER : 3|1@1+ (1,0) [0|1] "" MasterESP32
+ SG_ ANT_IFF_NORM : 4|1@1+ (1,0) [0|1] "" MasterESP32
+ SG_ ANT_IFF_LOWER : 5|1@1+ (1,0) [0|1] "" MasterESP32
+ SG_ ANT_UHF_UPPER : 6|1@1+ (1,0) [0|1] "" MasterESP32
+ SG_ ANT_UHF_NORM : 7|1@1+ (1,0) [0|1] "" MasterESP32
+ SG_ ANT_UHF_LOWER : 8|1@1+ (1,0) [0|1] "" MasterESP32
+ SG_ MMC_ON : 9|1@1+ (1,0) [0|1] "" MasterESP32
+ SG_ MMC_OFF : 10|1@1+ (1,0) [0|1] "" MasterESP32
+ SG_ ST_STA_ON : 11|1@1+ (1,0) [0|1] "" MasterESP32
+ SG_ ST_STA_OFF : 12|1@1+ (1,0) [0|1] "" MasterESP32
+ SG_ MFD_ON : 13|1@1+ (1,0) [0|1] "" MasterESP32
+ SG_ MFD_OFF : 14|1@1+ (1,0) [0|1] "" MasterESP32
+ SG_ UFC_ON : 15|1@1+ (1,0) [0|1] "" MasterESP32
+ SG_ UFC_OFF : 16|1@1+ (1,0) [0|1] "" MasterESP32
+ SG_ MAP_ON : 17|1@1+ (1,0) [0|1] "" MasterESP32
+ SG_ MAP_OFF : 18|1@1+ (1,0) [0|1] "" MasterESP32
+ SG_ DL_ON : 19|1@1+ (1,0) [0|1] "" MasterESP32
+ SG_ DL_OFF : 20|1@1+ (1,0) [0|1] "" MasterESP32
+ SG_ EGI_OFF : 21|1@1+ (1,0) [0|1] "" MasterESP32
+ SG_ EGI_STOR_HDG : 22|1@1+ (1,0) [0|1] "" MasterESP32
+ SG_ EGI_NORM : 23|1@1+ (1,0) [0|1] "" MasterESP32
+ SG_ EGI_NAV : 24|1@1+ (1,0) [0|1] "" MasterESP32
+ SG_ EGI_CAL : 25|1@1+ (1,0) [0|1] "" MasterESP32
+ SG_ EGI_IN_FLT_ALIGN : 26|1@1+ (1,0) [0|1] "" MasterESP32
+ SG_ EGI_ATT : 27|1@1+ (1,0) [0|1] "" MasterESP32
+ SG_ MIDS_ZERO : 28|1@1+ (1,0) [0|1] "" MasterESP32
+ SG_ MIDS_OFF : 29|1@1+ (1,0) [0|1] "" MasterESP32
+ SG_ MIDS_ON : 30|1@1+ (1,0) [0|1] "" MasterESP32
+
+BO_ 22 CNSL_RT_KY58_OXY: 3 ConsolePanels
+ SG_ KY58_VOL_CW : 0|1@1+ (1,0) [0|1] "" MasterESP32
+ SG_ KY58_VOL_CCW : 1|1@1+ (1,0) [0|1] "" MasterESP32
+ SG_ KY58_VOL_SW : 2|1@1+ (1,0) [0|1] "" MasterESP32
+ SG_ KY58_MODE_P : 3|1@1+ (1,0) [0|1] "" MasterESP32
+ SG_ KY58_MODE_C : 4|1@1+ (1,0) [0|1] "" MasterESP32
+ SG_ KY58_MODE_LD : 5|1@1+ (1,0) [0|1] "" MasterESP32
+ SG_ KY58_MODE_RV : 6|1@1+ (1,0) [0|1] "" MasterESP32
+ SG_ KY58_FILL_Z : 7|1@1+ (1,0) [0|1] "" MasterESP32
+ SG_ KY58_FILL_1 : 8|1@1+ (1,0) [0|1] "" MasterESP32
+ SG_ KY58_FILL_2 : 9|1@1+ (1,0) [0|1] "" MasterESP32
+ SG_ KY58_FILL_3 : 10|1@1+ (1,0) [0|1] "" MasterESP32
+ SG_ KY58_FILL_4 : 11|1@1+ (1,0) [0|1] "" MasterESP32
+ SG_ KY58_FILL_5 : 12|1@1+ (1,0) [0|1] "" MasterESP32
+ SG_ KY58_PWR_OFF : 13|1@1+ (1,0) [0|1] "" MasterESP32
+ SG_ KY58_PWR_ON : 14|1@1+ (1,0) [0|1] "" MasterESP32
+ SG_ KY58_PWR_TD : 15|1@1+ (1,0) [0|1] "" MasterESP32
+
+BO_ 1792 LIGHTING: 1 MasterESP32
+ SG_ BacklightMode : 0|8@1+ (1,0) [0|2] "" ConsolePanels
+
+CM_ BO_ 256 "Master Caution Panel - 32 caution lights plus TEST mode. Address: 0x100";
+CM_ SG_ 256 TEST_MODE "When set, illuminates all 32 caution positions including blanks. Triggered by MAL & IND LTS test switch in BMS.";
+CM_ SG_ 256 NUCLEAR "Not modeled in BMS - only lights during TEST MODE";
+CM_ SG_ 256 OXY_LOW "Not modeled in BMS - only lights during TEST MODE";
+
+CM_ BO_ 1045 "Fuel Totalizer Gauge - Combined fwd/aft tank levels and total fuel. Address: 0x415";
+CM_ SG_ 1045 FuelFwd "Forward fuel tank quantity (0-4100 lbs). Controls stepper motor 1 (GPIO35-38).";
+CM_ SG_ 1045 FuelAft "Aft fuel tank quantity (0-4100 lbs). Controls stepper motor 2 (GPIO39-42).";
+CM_ SG_ 1045 FuelTotal "Total fuel quantity displayed on OLED (0-15000 lbs, rounded to nearest 100).";
+
+CM_ BO_ 1043 "EPU Fuel quantity as percentage. Address: 0x413";
+CM_ BO_ 1044 "Hydraulic pressure gauges for A and B systems. Address: 0x414";
+CM_ SG_ 1044 HydPressureA "Hydraulic system A pressure (0-4500 psi). Controls stepper motor 1 (GPIO4-7).";
+CM_ SG_ 1044 HydPressureB "Hydraulic system B pressure (0-4500 psi). Controls stepper motor 2 (GPIO15-18).";
+CM_ BO_ 1280 "Fuel flow rate in pounds per hour. Address: 0x500";
+
+CM_ BO_ 16 "Right Console - Sensor and HUD Panel switches. Address: 0x010";
+CM_ BO_ 18 "Right Console - Lighting Panel switches. Address: 0x012";
+CM_ SG_ 18 MAL_IND_LTS_BRT "MAL & IND LTS switch in BRT position. Controls caution panel brightness (255).";
+CM_ SG_ 18 MAL_IND_LTS_DIM "MAL & IND LTS switch in DIM position. Controls caution panel brightness (64).";
+
+CM_ BO_ 20 "Right Console - ANTI-ICE and Avionics Panel switches. Address: 0x014";
+
+CM_ BO_ 1568 "PFL Line 1, characters 0-7. Address: 0x620";
+CM_ BO_ 1569 "PFL Line 1, characters 8-15. Address: 0x621";
+CM_ BO_ 1570 "PFL Line 1, characters 16-23. Address: 0x622";
+CM_ BO_ 1571 "PFL Line 1, reserved (future: chars 24-25 + invert flags). Address: 0x623";
+CM_ BO_ 1572 "PFL Line 2, characters 0-7. Address: 0x624";
+CM_ BO_ 1573 "PFL Line 2, characters 8-15. Address: 0x625";
+CM_ BO_ 1574 "PFL Line 2, characters 16-23. Address: 0x626";
+CM_ BO_ 1575 "PFL Line 2, reserved (future: chars 24-25 + invert flags). Address: 0x627";
+CM_ BO_ 1576 "PFL Line 3, characters 0-7. Address: 0x628";
+CM_ BO_ 1577 "PFL Line 3, characters 8-15. Address: 0x629";
+CM_ BO_ 1578 "PFL Line 3, characters 16-23. Address: 0x62A";
+CM_ BO_ 1579 "PFL Line 3, reserved (future: chars 24-25 + invert flags). Address: 0x62B";
+CM_ BO_ 1580 "PFL Line 4, characters 0-7. Address: 0x62C";
+CM_ BO_ 1581 "PFL Line 4, characters 8-15. Address: 0x62D";
+CM_ BO_ 1582 "PFL Line 4, characters 16-23. Address: 0x62E";
+CM_ BO_ 1583 "PFL Line 4, reserved (future: chars 24-25 + invert flags). Address: 0x62F";
+CM_ BO_ 1584 "PFL Line 5, characters 0-7. Address: 0x630";
+CM_ BO_ 1585 "PFL Line 5, characters 8-15. Address: 0x631";
+CM_ BO_ 1586 "PFL Line 5, characters 16-23. Address: 0x632";
+CM_ BO_ 1587 "PFL Line 5, reserved (future: chars 24-25 + invert flags). Address: 0x633";
+
+CM_ BO_ 1792 "Cockpit lighting control (flood, backlights, etc.). Address: 0x700";
+CM_ SG_ 1792 BacklightMode "Lighting brightness: 0=OFF, 1=DIM, 2=BRT";
+
+BA_DEF_ BO_  "GenMsgCycleTime" INT 0 10000;
+BA_DEF_ SG_  "GenSigStartValue" INT 0 2147483647;
+
+BA_DEF_DEF_  "GenMsgCycleTime" 0;
+BA_DEF_DEF_  "GenSigStartValue" 0;
+
+BA_ "GenMsgCycleTime" BO_ 256 100;
+BA_ "GenMsgCycleTime" BO_ 1045 100;
+BA_ "GenMsgCycleTime" BO_ 1043 1000;
+BA_ "GenMsgCycleTime" BO_ 1044 100;
+BA_ "GenMsgCycleTime" BO_ 1280 500;
+BA_ "GenMsgCycleTime" BO_ 1568 150;
+BA_ "GenMsgCycleTime" BO_ 1569 150;
+BA_ "GenMsgCycleTime" BO_ 1570 150;
+BA_ "GenMsgCycleTime" BO_ 1571 150;
+BA_ "GenMsgCycleTime" BO_ 1572 150;
+BA_ "GenMsgCycleTime" BO_ 1573 150;
+BA_ "GenMsgCycleTime" BO_ 1574 150;
+BA_ "GenMsgCycleTime" BO_ 1575 150;
+BA_ "GenMsgCycleTime" BO_ 1576 150;
+BA_ "GenMsgCycleTime" BO_ 1577 150;
+BA_ "GenMsgCycleTime" BO_ 1578 150;
+BA_ "GenMsgCycleTime" BO_ 1579 150;
+BA_ "GenMsgCycleTime" BO_ 1580 150;
+BA_ "GenMsgCycleTime" BO_ 1581 150;
+BA_ "GenMsgCycleTime" BO_ 1582 150;
+BA_ "GenMsgCycleTime" BO_ 1583 150;
+BA_ "GenMsgCycleTime" BO_ 1584 150;
+BA_ "GenMsgCycleTime" BO_ 1585 150;
+BA_ "GenMsgCycleTime" BO_ 1586 150;
+BA_ "GenMsgCycleTime" BO_ 1587 150;
+BA_ "GenMsgCycleTime" BO_ 16 50;
+BA_ "GenMsgCycleTime" BO_ 18 50;
+BA_ "GenMsgCycleTime" BO_ 20 50;
+BA_ "GenMsgCycleTime" BO_ 1792 1000;
+
+VAL_ 1792 BacklightMode 0 "OFF" 1 "DIM" 2 "BRT" ;

@@ -1,0 +1,214 @@
+Panel,Switch_Name,Switch_Type,Notes,Validated
+AIR,AIR SOURCE Knob,4-position,,Y
+ALT GEAR,Extend Gear Handle,momentary,,Y
+ALT GEAR,Reset Button,momentary,,Y
+AUDIO1,COMM 1 Knob,encoder,,Y
+AUDIO1,COMM 1 Mode Knob,2-position,diagram shows 3 pos,Y
+AUDIO1,COMM 2 Knob,encoder,,Y
+AUDIO1,COMM 2 Mode Knob,2-position,diagram shows 3 pos,Y
+AUDIO1,MSL Knob,encoder,,Y
+AUDIO1,THREAT Knob,encoder,sim doesnt have TF or Secure Voice knobs,Y
+AUDIO2,ILS Knob,encoder,sim doesnt have Tacan or Hot mic/cypher switch,Y
+AUDIO2,INTERCOM Knob,encoder,,Y
+AUX,CNI Knob Switch,2-position,rotary switch,Y
+AUX,IFF ENABLE Switch,3-position,need to check sim,
+AUX,IFF MODE 3 Digit 1,2-position,,Y
+AUX,IFF MODE 3 Digit 2,2-position,,Y
+AUX,IFF MODE I Digit 1,2-position,,Y
+AUX,IFF MODE I Digit 2,2-position,,Y
+AUX,M-4 CODE Switch,2-position,no A/B position in sim,Y
+AUX,MASTER Knob,5-position,,Y
+AUX,MONITOR Switch,2-position,,Y
+AUX,REPLY Switch,3-position,,Y
+AUX,STATION SELECTOR Switch,2-position,3 pos in diagram. sim doesnt have REC,Y
+AVIONICS,DL Switch,2-position,,Y
+AVIONICS,FCC Switch,2-position,not in diagram,Y
+AVIONICS,GPS Switch,2-position,,Y
+AVIONICS,INS Knob,4-position,6 position in diagram. Sim has 4,Y
+AVIONICS,MAP Switch,2-position,not in diagram,Y
+AVIONICS,MFD Switch,2-position,,Y
+AVIONICS,MIDS Knob,3-position,not in diagram. knob in sim,Y
+AVIONICS,SMS Switch,2-position,not in diagram,Y
+AVIONICS,UFC Switch,2-position,,Y
+AVTR,AVTR Switch,3-position,,Y
+CMDS,CH Switch,2-position,,Y
+CMDS,DISP Switch,2-position,I think this is MWS in diagram,Y
+CMDS,FL Switch,2-position,,Y
+CMDS,JETT Switch,2-position,,Y
+CMDS,JMR Switch,2-position,,Y
+CMDS,MODE Knob,6-position,,Y
+CMDS,MWS Switch,2-position,,Y
+CMDS,O1 Switch,2-position,,Y
+CMDS,O2 Switch,2-position,,Y
+CMDS,PRGM Knob,4-position,5 position in diagram,Y
+CMDS,RWR Switch,2-position,,Y
+ECM,BIT Button,momentary,,Y
+ECM,Mode 1,momentary,,Y
+ECM,Mode 2,momentary,,Y
+ECM,Mode 3,momentary,,Y
+ECM,Mode 4,momentary,,Y
+ECM,Mode 5,momentary,,Y
+ECM,OPR Switch,2-position,no stby in sim,Y
+ECM,XMT ASPIS,2-position,this is 3 pos in diagram. no off in sim,Y
+ECM,XMT Switch,3-position,,Y
+ELEC,CAUTION RESET Button,momentary,,y
+ELEC,MAIN PWR Switch,3-position,,y
+ENG,ENG CONT Switch,2-position,,Y
+ENG,JFS Switch,3-position,,Y
+EPU,EPU Switch,3-position,,Y
+EXT,ANTI COLLISION Knob,8-position,not in diagram,Y
+EXT,ANTI COLLISION Switch,2-position,,Y
+EXT,FUSELAGE Switch,3-position,,Y
+EXT,MASTER Knob,5-position,doesnt exist in diagram,Y
+EXT,POSITION Switch,2-position,,Y
+EXT,WING/TAIL Switch,3-position,,Y
+EYE,F ACK Button,momentary,,Y
+EYE,MASTER CAUTION Button,momentary,,Y
+FLT,ALT FLAPS Switch,2-position,,Y
+FLT,BIT Switch,momentary,,Y
+FLT,DIGITAL Switch,2-position,,Y
+FLT,FLCS RESET Switch,momentary,momentary toggle,Y
+FLT,LE FLAPS Switch,2-position,,Y
+FLT,MANUAL TF FLYUP Switch,2-position,,Y
+FUEL,AIR REFUEL Switch,2-position,,Y
+FUEL,ENG FEED Knob,4-position,,Y
+FUEL,MASTER Switch,2-position,,Y
+GEAR,BRAKES,2-position,,Y
+GEAR,DN LOCK REL,momentary,,Y
+GEAR,EMER STORES JETTISON Button,momentary,,Y
+GEAR,GND JETT Switch,2-position,,Y
+GEAR,HOOK Switch,2-position,,Y
+GEAR,HORN SILENCER Button,momentary,,Y
+GEAR,LG Handle,2-position,will be custom switch,Y
+GEAR,LIGHTS Switch,3-position,,Y
+GEAR,PARKING BRAKE Switch,3-position,,Y
+GEAR,STORES CONFIG Switch,2-position,,Y
+HMCS,HMSC Knob,momentary,,Y
+HUD,Altitude Switch,3-position,hud has no test step in sim,Y
+HUD,Brightness Switch,3-position,,Y
+HUD,DED Data Switch,3-position,,Y
+HUD,DEPR RET Switch,3-position,,Y
+HUD,FPM Switch,3-position,,Y
+HUD,Scales Switch,3-position,,Y
+HUD,Velocity Switch,3-position,,Y
+ICE,ENGINE Switch,3-position,,Y
+ICE,IFF UHF,3-position,on switch for UHF and IFF in sim,Y
+ICP,0-M-SEL Button,momentary,,Y
+ICP,1-ILS Button,momentary,,Y
+ICP,2-ALOW Button,momentary,,Y
+ICP,A-A Button,momentary,,Y
+ICP,A-G Button,momentary,,Y
+ICP,3 Button,momentary,,Y
+ICP,4-STPT Button,momentary,,Y
+ICP,5-CRUS Button,momentary,,Y
+ICP,6-TIME Button,momentary,,Y
+ICP,7-MARK Button,momentary,,Y
+ICP,8-FIX Button,momentary,,Y
+ICP,9-A-CAL Button,momentary,,Y
+ICP,BRT Wheel,encoder,,Y
+ICP,COM1 Button,momentary,,Y
+ICP,COM2 Button,momentary,,Y
+ICP,DCS DOWN,momentary,,Y
+ICP,DCS RTN (Left),momentary,,Y
+ICP,DCS SEQ (Right),momentary,,Y
+ICP,DCS UP,momentary,,Y
+ICP,DEPR RET Wheel,encoder,,Y
+ICP,DRIFT C/O Switch,3-position,momentary down,Y
+ICP,ENTER Button,momentary,,Y
+ICP,FLIR,momentary,WX Mode,Y
+ICP,FLIR Rocker,2-position,should use 2 momentary,Y
+ICP,IFF Button,momentary,,Y
+ICP,LIST Button,momentary,,Y
+ICP,NEXT Button,momentary,,Y
+ICP,PREVIOUS Button,momentary,,Y
+ICP,RCL Button,momentary,,Y
+ICP,SYM Wheel,rotary,,Y
+INSTR,MODE Knob,4-position,3 position in diagram- 4 in sim,Y
+LEFT WALL,CANOPY,3-position,,Y
+LEFT WALL,SLAP Switch (ECM PRGRM #5),momentary,,Y
+LEFT WALL,SPIDER,2-position,will probably be micro or momomentary,Y
+LMFD,GAIN Button,2-position,,Y
+LMFD,OSB-1 Button,momentary,,Y
+LMFD,OSB-10 Button,momentary,,Y
+LMFD,OSB-11 Button,momentary,,Y
+LMFD,OSB-12 Button,momentary,,Y
+LMFD,OSB-13 Button,momentary,,Y
+LMFD,OSB-14 Button,momentary,,Y
+LMFD,OSB-15 Button,momentary,,Y
+LMFD,OSB-16 Button,momentary,,Y
+LMFD,OSB-17 Button,momentary,,Y
+LMFD,OSB-18 Button,momentary,,Y
+LMFD,OSB-19 Button,momentary,,Y
+LMFD,OSB-2 Button,momentary,,Y
+LMFD,OSB-20 Button,momentary,,Y
+LMFD,OSB-3 Button,momentary,,Y
+LMFD,OSB-4 Button,momentary,,Y
+LMFD,OSB-5 Button,momentary,,Y
+LMFD,OSB-6 Button,momentary,,Y
+LMFD,OSB-7 Button,momentary,,Y
+LMFD,OSB-8 Button,momentary,,Y
+LMFD,OSB-9 Button,momentary,,Y
+MAIN,Altimeter Pressure Knob,encoder,,Y
+MAIN,HSI CRS Knob,encoder,,Y
+MAIN,HSI HDG Knob,encoder,,Y
+MISC,LASER Switch,2-position,,Y
+MISC,MASTER ARM Switch,3-position,,Y
+MISC,PITCH Switch,3-position,,Y
+MISC,RF Switch,3-position,,Y
+MISC,ROLL Switch,3-position,,Y
+MPO,MANUAL PITCH Switch,2-position,momentary on sw,Y
+OXY,Setting 2,2-position,no flow or 100% switches in sim,Y
+QTY,EXT FUEL TRANS Switch,2-position,,Y
+QTY,FUEL QTY SEL Knob,6-position,,Y
+RMFD,OSB-1 Button,momentary,,Y
+RMFD,OSB-10 Button,momentary,,Y
+RMFD,OSB-11 Button,momentary,,Y
+RMFD,OSB-12 Button,momentary,,Y
+RMFD,OSB-13 Button,momentary,,Y
+RMFD,OSB-14 Button,momentary,,Y
+RMFD,OSB-15 Button,momentary,,Y
+RMFD,OSB-16 Button,momentary,,Y
+RMFD,OSB-17 Button,momentary,,Y
+RMFD,OSB-18 Button,momentary,,Y
+RMFD,OSB-19 Button,momentary,,Y
+RMFD,OSB-2 Button,momentary,,Y
+RMFD,OSB-20 Button,momentary,,Y
+RMFD,OSB-3 Button,momentary,,Y
+RMFD,OSB-4 Button,momentary,,Y
+RMFD,OSB-5 Button,momentary,,Y
+RMFD,OSB-6 Button,momentary,,Y
+RMFD,OSB-7 Button,momentary,,Y
+RMFD,OSB-8 Button,momentary,,Y
+RMFD,OSB-9 Button,momentary,,Y
+RWR,Brightness Knob,encoder,,Y
+SEAT,EJECT Handle,momentary,,Y
+SEAT,Safety Lever,2-position,will be custom micro sw,Y
+SNSR,FCR Switch,2-position,,Y
+SNSR,LEFT HDPT Switch,2-position,,Y
+SNSR,RDR ALT Switch,3-position,,Y
+SNSR,RIGHT HDPT Switch,2-position,,Y
+TEST,EPU/GEN Switch,2-position,momentary on,Y
+TEST,FIRE & OHEAT DETECT Button,momentary,,Y
+TEST,FLCS PWR TEST Switch,2-position,momentary,Y
+TEST,MAL & IND LTS Button,momentary,Hold and release in sim. no push/toggle will need virtual btn for off,Y
+TEST,OXY QTY Switch,2-position,momentary on,Y
+TEST,PROBE HEAT Switch,3-position,,Y
+TRIM,PITCH TRIM Wheel,encoder,,Y
+TRIM,ROLL TRIM Wheel,encoder,,Y
+TRIM,TRIM/AP DISC Switch,2-position,,Y
+TRIM,YAW TRIM Knob,encoder,,Y
+TWA,POWER Button,momentary,,Y
+TWP,HANDOFF,momentary,,Y
+TWP,MISSILE LAUNCH,momentary,,Y
+TWP,SYS TEST,momentary,,Y
+TWP,TGT SEP,momentary,,Y
+UHF,FUNCTION Knob,3-position,4 pos in diagram,Y
+UHF,MODE Knob,3-position,,Y
+UHF,PRESET CHANNEL Knob,encoder,,Y
+UHF,A-3-2-T Rotary X**.***,encoder,,Y
+UHF,Manual Frequency *X*.***,encoder,,Y
+UHF,Manual Frequency **X.***,encoder,,Y
+UHF,Manual Frequency ***.X**,encoder,,Y
+UHF,Manual Frequency ***.*XX,encoder,,Y
+UHF,VOL Knob,encoder,,Y
+ZERO,VMS Switch,2-position,,Y

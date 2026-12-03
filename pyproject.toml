@@ -1,0 +1,79 @@
+[project]
+name = "viper-pit-canbus"
+version = "0.1.0"
+description = "F-16 Viper cockpit integration via CAN bus for Falcon BMS"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "psutil>=7.0.0",
+    "pyserial>=3.5",
+    "pydantic>=2.0.0",
+    "cantools>=40.7.1",
+]
+
+[project.scripts]
+viper-collector = "collector.main:main"
+
+[dependency-groups]
+dev = [
+    "platformio>=6.1.18",
+    "pytest>=8.0.0",
+    "ruff>=0.12.10",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.uv]
+package = true
+
+[tool.hatch.build.targets.wheel]
+packages = ["collector"]
+
+[tool.pytest.ini_options]
+testpaths = ["collector/tests"]
+python_files = ["test_*.py"]
+python_classes = ["Test*"]
+python_functions = ["test_*"]
+addopts = [
+    "-v",
+    "--strict-markers",
+    "--tb=short",
+]
+markers = [
+    "unit: Unit tests that don't require external dependencies",
+    "integration: Integration tests that may require BMS or hardware",
+]
+
+[tool.ruff]
+# Enable pycodestyle (`E`) and Pyflakes (`F`) codes by default
+line-length = 120
+target-version = "py311"
+
+[tool.ruff.lint]
+select = [
+    "E",      # pycodestyle errors
+    "W",      # pycodestyle warnings
+    "F",      # pyflakes
+    "I",      # isort (import sorting)
+    "N",      # pep8-naming
+    "UP",     # pyupgrade
+    "B",      # flake8-bugbear
+    "C4",     # flake8-comprehensions
+    "SIM",    # flake8-simplify
+]
+ignore = [
+    "E501",   # line too long (handled by formatter)
+]
+
+[tool.ruff.lint.per-file-ignores]
+"__init__.py" = ["F401"]  # Allow unused imports in __init__.py
+"collector/tests/**" = ["N802", "N803", "N815"]  # Allow non-lowercase names in tests (mock BMS data)
+"collector/bms_flight_data.py" = ["N815"]  # BMS field names must match FlightData.h (mixedCase)
+"collector/models/bms_data.py" = ["N815"]  # BMS field names must match FlightData.h (mixedCase)
+
+[tool.ruff.format]
+quote-style = "double"
+indent-style = "space"
+line-ending = "auto"

@@ -1,0 +1,396 @@
+Panel,Switch_Name,Position,BMS_Command,Notes,Validated
+AIR,AIR SOURCE Knob,DUMP,SimAirSourceDump,,Y
+AIR,AIR SOURCE Knob,NORM,SimAirSourceNorm,,Y
+AIR,AIR SOURCE Knob,OFF,SimAirSourceOff,,Y
+AIR,AIR SOURCE Knob,RAM,SimAirSourceRam,,Y
+ALT GEAR,Extend Gear Handle,Push,AFAlternateGear,,Y
+ALT GEAR,Reset Button,Push,AFAlternateGearReset,,Y
+AUDIO1,COMM 1 Knob,CCW,SimStepComm1VolumeDown,,Y
+AUDIO1,COMM 1 Knob,CW,SimStepComm1VolumeUp,,Y
+AUDIO1,COMM 1 Knob,PUSH,SimComm1PowerOn,,Y
+AUDIO1,COMM 1 Mode Knob,GD,SimAud1Com1Gd,,Y
+AUDIO1,COMM 1 Mode Knob,SQL,SimAud1Com1Sql,,Y
+AUDIO1,COMM 2 Knob,CCW,SimStepComm2VolumeDown,,Y
+AUDIO1,COMM 2 Knob,CW,SimStepComm2VolumeUp,,Y
+AUDIO1,COMM 2 Knob,PUSH,SimComm2PowerOn,,Y
+AUDIO1,COMM 2 Mode Knob,GD,SimAud1Com2Gd,,Y
+AUDIO1,COMM 2 Mode Knob,SQL,SimAud1Com2Sql,,Y
+AUDIO1,MSL Knob,CCW,SimStepMissileVolumeDown,,Y
+AUDIO1,MSL Knob,CW,SimStepMissileVolumeUp,,Y
+AUDIO1,THREAT Knob,CCW,SimStepThreatVolumeDown,,Y
+AUDIO1,THREAT Knob,CW,SimStepThreatVolumeUp,,Y
+AUDIO2,ILS Knob,CCW,SimILSDown,,Y
+AUDIO2,ILS Knob,CW,SimILSUp,,Y
+AUDIO2,INTERCOM Knob,CCW,SimStepIntercomVolumeDown,,Y
+AUDIO2,INTERCOM Knob,CW,SimStepIntercomVolumeUp,,Y
+AUX,CNI Knob Switch,BACKUP,SimAuxComBackup,,Y
+AUX,CNI Knob Switch,UFC,SimAuxComUFC,,Y
+AUX,IFF ENABLE Switch,M1/M3,SimIFFEnableM1M3,need to check sim,
+AUX,IFF ENABLE Switch,M3/MS,SimIFFEnableM3MS,need to check sim,
+AUX,IFF ENABLE Switch,OFF,SimIFFEnableOff,need to check sim,
+AUX,IFF MODE 3 Digit 1,DOWN,SimIFFBackupM3Digit1Dec,,Y
+AUX,IFF MODE 3 Digit 1,UP,SimIFFBackupM3Digit1Inc,,Y
+AUX,IFF MODE 3 Digit 2,DOWN,SimIFFBackupM3Digit2Dec,,Y
+AUX,IFF MODE 3 Digit 2,UP,SimIFFBackupM3Digit2Inc,,Y
+AUX,IFF MODE I Digit 1,DOWN,SimIFFBackupM1Digit1Dec,,Y
+AUX,IFF MODE I Digit 1,UP,SimIFFBackupM1Digit1Inc,,Y
+AUX,IFF MODE I Digit 2,DOWN,SimIFFBackupM1Digit2Dec,,Y
+AUX,IFF MODE I Digit 2,UP,SimIFFBackupM1Digit2Inc,,Y
+AUX,M-4 CODE Switch,4 CODE Switch - HOLD,SimIFFCodeSwitchHold,no a/b pos in sim,Y
+AUX,M-4 CODE Switch,4 CODE Switch - ZERO,SimIFFCodeSwitchZero,,Y
+AUX,MASTER Knob,EMER,SimIFFMasterEmerg,,Y
+AUX,MASTER Knob,LOW,SimIFFMasterLow,,Y
+AUX,MASTER Knob,NORM,SimIFFMasterNorm,,Y
+AUX,MASTER Knob,OFF,SimIFFMasterOff,,Y
+AUX,MASTER Knob,STBY,SimIFFMasterStby,,Y
+AUX,MONITOR Switch,AUDIO,SimIFFMode4MonitorAud,,Y
+AUX,MONITOR Switch,OUT,SimIFFMode4MonitorOff,,Y
+AUX,REPLY Switch,A,SimIFFMode4ReplyAlpha,,Y
+AUX,REPLY Switch,B,SimIFFMode4ReplyBravo,,Y
+AUX,REPLY Switch,OUT,SimIFFMode4ReplyOff,,Y
+AUX,STATION SELECTOR Switch,A/A TR,SimTACANAATR,,Y
+AUX,STATION SELECTOR Switch,T/R,SimTACANTR,,Y
+AVIONICS,DL Switch,OFF,SimDLOff,,Y
+AVIONICS,DL Switch,ON,SimDLOn,,Y
+AVIONICS,FCC Switch,OFF,SimFCCOff,,Y
+AVIONICS,FCC Switch,ON,SimFCCOn,,Y
+AVIONICS,GPS Switch,OFF,SimGPSOff,,Y
+AVIONICS,GPS Switch,ON,SimGPSOn,,Y
+AVIONICS,INS Knob,IN FLT ALIGN,SimINSInFlt,,Y
+AVIONICS,INS Knob,NAV,SimINSNav,,Y
+AVIONICS,INS Knob,NORM,SimINSNorm,,Y
+AVIONICS,INS Knob,OFF,SimINSOff,,Y
+AVIONICS,MAP Switch,OFF,SimMAPOff,,Y
+AVIONICS,MAP Switch,ON,SimMAPOn,,Y
+AVIONICS,MFD Switch,OFF,SimMFDOff,,Y
+AVIONICS,MFD Switch,ON,SimMFDOn,,Y
+AVIONICS,MIDS Knob,OFF,SimMIDSLVTOff,,Y
+AVIONICS,MIDS Knob,ON,SimMIDSLVTOn,,Y
+AVIONICS,MIDS Knob,ZERO,SimMIDSLVTZero,,Y
+AVIONICS,SMS Switch,OFF,SimSMSOff,,Y
+AVIONICS,SMS Switch,ON,SimSMSOn,,Y
+AVIONICS,UFC Switch,OFF,SimUFCOff,,Y
+AVIONICS,UFC Switch,ON,SimUFCOn,,Y
+AVTR,AVTR Switch,AUTO,SimAVTRSwitchAuto,,Y
+AVTR,AVTR Switch,OFF,SimAVTRSwitchOff,,Y
+AVTR,AVTR Switch,ON,SimAVTRSwitchOn,,Y
+CMDS,CH Switch,Power OFF,SimEWSChaffOff,,Y
+CMDS,CH Switch,Power ON,SimEWSChaffOn,,Y
+CMDS,DISP Switch,Power Off (MLU EW Panel),SimEWSDispOff,,Y
+CMDS,DISP Switch,Power On (MLU EW Panel),SimEWSDispOn,,Y
+CMDS,FL Switch,Power OFF,SimEWSFlareOff,,Y
+CMDS,FL Switch,Power ON,SimEWSFlareOn,,Y
+CMDS,JETT Switch,OFF,SimEwsJettOff,,Y
+CMDS,JETT Switch,ON,SimEwsJettOn,,Y
+CMDS,JMR Switch,Power OFF,SimEWSJammerOff,,Y
+CMDS,JMR Switch,Power ON,SimEWSJammerOn,,Y
+CMDS,MODE Knob,AUTO,SimEWSModeAuto,,Y
+CMDS,MODE Knob,BYP,SimEWSModeByp,,Y
+CMDS,MODE Knob,MAN,SimEWSModeMan,,Y
+CMDS,MODE Knob,OFF,SimEWSModeOff,,Y
+CMDS,MODE Knob,SEMI,SimEWSModeSemi,,Y
+CMDS,MODE Knob,STBY,SimEWSModeStby,,Y
+CMDS,MWS Switch,Power OFF,SimEWSMwsOff,,Y
+CMDS,MWS Switch,Power ON,SimEWSMwsOn,,Y
+CMDS,O1 Switch,Power OFF,SimEWSO1Off,,Y
+CMDS,O1 Switch,Power ON,SimEWSO1On,,Y
+CMDS,O2 Switch,Power OFF,SimEWSO2Off,,Y
+CMDS,O2 Switch,Power ON,SimEWSO2On,,Y
+CMDS,PRGM Knob,1,SimEWSProgOne,,Y
+CMDS,PRGM Knob,2,SimEWSProgTwo,,Y
+CMDS,PRGM Knob,3,SimEWSProgThree,,Y
+CMDS,PRGM Knob,4,SimEWSProgFour,,Y
+CMDS,RWR Switch,Power OFF,SimEWSRWROff,,Y
+CMDS,RWR Switch,Power ON,SimEWSRWROn,,Y
+ECM,BIT Button,Hold,SimECMBit,,Y
+ECM,Mode 1,Push,SimEcmMode1Toggle,,Y
+ECM,Mode 2,Push,SimEcmMode2Toggle,,Y
+ECM,Mode 3,Push,SimEcmMode3Toggle,,Y
+ECM,Mode 4,Push,SimEcmMode4Toggle,,Y
+ECM,Mode 5,Push,SimEcmMode5Toggle,,Y
+ECM,OPR Switch,OFF,SimEcmPowerOff,,Y
+ECM,OPR Switch,OPR,SimEcmPowerOn,,Y
+ECM,XMT ASPIS,OPER,SimXMTASPISOper,,Y
+ECM,XMT ASPIS,STDBY,SimXMTASPISStdby,,Y
+ECM,XMT Switch,1,SimXMit1,,Y
+ECM,XMT Switch,2,SimXMit2,,Y
+ECM,XMT Switch,3,SimXMit3,,Y
+ELEC,CAUTION RESET Button,Push,SimElecReset,,Y
+ELEC,MAIN PWR Switch,BATT,SimMainPowerBatt,,Y
+ELEC,MAIN PWR Switch,MAIN,SimMainPowerMain,,Y
+ELEC,MAIN PWR Switch,OFF,SimMainPowerOff,,Y
+ENG,ENG CONT Switch,PRI,SimEngContPri,,Y
+ENG,ENG CONT Switch,SEC,SimEngContSec,,Y
+ENG,JFS Switch,OFF,SimJfsStartMid,,Y
+ENG,JFS Switch,START 1,SimJfsStartUp,,Y
+ENG,JFS Switch,START 2,SimJfsStartDown,,Y
+EPU,EPU Switch,NORM,SimEpuAuto,,Y
+EPU,EPU Switch,OFF,SimEpuOff,,Y
+EPU,EPU Switch,ON,SimEpuOn,,Y
+EXT,ANTI COLLISION Knob,1,SimAntiColMode1,,Y
+EXT,ANTI COLLISION Knob,2,SimAntiColMode2,,Y
+EXT,ANTI COLLISION Knob,3,SimAntiColMode3,,Y
+EXT,ANTI COLLISION Knob,4,SimAntiColMode4,,Y
+EXT,ANTI COLLISION Knob,A,SimAntiColModeA,,Y
+EXT,ANTI COLLISION Knob,B,SimAntiColModeB,,Y
+EXT,ANTI COLLISION Knob,C,SimAntiColModeC,,Y
+EXT,ANTI COLLISION Knob,OFF,SimAntiColModeOff,,Y
+EXT,ANTI COLLISION Switch,OFF,SimAntiCollOff,,Y
+EXT,ANTI COLLISION Switch,ON,SimAntiCollOn,,Y
+EXT,FUSELAGE Switch,BRT,SimFuselageLightUp,,Y
+EXT,FUSELAGE Switch,DIM,SimFuselageLightDown,,Y
+EXT,FUSELAGE Switch,OFF,SimFuselageLightMid,,Y
+EXT,MASTER Knob,A-C,SimExtlMasterCovertAC,,Y
+EXT,MASTER Knob,ALL,SimExtlMasterCovertAll,,Y
+EXT,MASTER Knob,FORM,SimExtlMasterCovertForm,,Y
+EXT,MASTER Knob,NORM,SimExtlMasterNorm,,Y
+EXT,MASTER Knob,OFF,SimExtlMasterOff,,Y
+EXT,POSITION Switch,FLASH,SimLightsFlash,,Y
+EXT,POSITION Switch,STEADY,SimLightsSteady,,Y
+EXT,WING/TAIL Switch,BRT,SimWingLightUp,,Y
+EXT,WING/TAIL Switch,DIM,SimWingLightDown,,Y
+EXT,WING/TAIL Switch,OFF,SimWingLightMid,,Y
+EYE,F ACK Button,Push,SimICPFAck,,Y
+EYE,MASTER CAUTION Button,Push,ExtinguishMasterCaution,,Y
+FLT,ALT FLAPS Switch,EXTEND,SimAltFlapsExtend,,Y
+FLT,ALT FLAPS Switch,NORM,SimAltFlapsNorm,,Y
+FLT,BIT Switch,Push,SimFLTBIT,,Y
+FLT,DIGITAL Switch,BACKUP,SimDigitalBUPBackup,,Y
+FLT,DIGITAL Switch,OFF,SimDigitalBUPOff,,Y
+FLT,FLCS RESET Switch,Hold,SimFLCSReset,,Y
+FLT,LE FLAPS Switch,AUTO,SimLEFAuto,,Y
+FLT,LE FLAPS Switch,LOCK,SimLEFLock,,Y
+FLT,MANUAL TF FLYUP Switch,DISABLE,SimManualFlyupDisable,,Y
+FLT,MANUAL TF FLYUP Switch,ENABLE,SimManualFlyupEnable,,Y
+FUEL,AIR REFUEL Switch,CLOSE,SimFuelDoorClose,,Y
+FUEL,AIR REFUEL Switch,OPEN,SimFuelDoorOpen,,Y
+FUEL,ENG FEED Knob,AFT,SimFuelPumpAft,,Y
+FUEL,ENG FEED Knob,FWD,SimFuelPumpFwd,,Y
+FUEL,ENG FEED Knob,NORM,SimFuelPumpNorm,,Y
+FUEL,ENG FEED Knob,OFF,SimFuelPumpOff,,Y
+FUEL,MASTER Switch,OFF,SimMasterFuelOff,,Y
+FUEL,MASTER Switch,ON,SimMasterFuelOn,,Y
+GEAR,BRAKES,Channel 1,SimBrakeChannelUp,,Y
+GEAR,BRAKES,Channel 2,SimBrakeChannelDown,,Y
+GEAR,DN LOCK REL,Push,AFEmergencyGearHandleUnlock,,Y
+GEAR,EMER STORES JETTISON Button,Hold,SimEmergencyJettison,,Y
+GEAR,GND JETT Switch,ENABLE,SimGndJettOn,,Y
+GEAR,GND JETT Switch,OFF,SimGndJettOff,,Y
+GEAR,HOOK Switch,DN,SimHookDown,,Y
+GEAR,HOOK Switch,UP,SimHookUp,,Y
+GEAR,HORN SILENCER Button,Push,SimSilenceHorn,,Y
+GEAR,LG Handle,DN,AFGearDown,,Y
+GEAR,LG Handle,UP,AFGearUp,,Y
+GEAR,LIGHTS Switch,LANDING,SimLandingLightUp,,Y
+GEAR,LIGHTS Switch,OFF,SimLandingLightMid,,Y
+GEAR,LIGHTS Switch,TAXI,SimLandingLightDown,,Y
+GEAR,PARKING BRAKE Switch,ANTI SKID,SimParkingBrakeMid,,Y
+GEAR,PARKING BRAKE Switch,OFF,SimParkingBrakeDown,,Y
+GEAR,PARKING BRAKE Switch,ON,SimParkingBrakeUp,,Y
+GEAR,STORES CONFIG Switch,CAT I,SimCATI,,Y
+GEAR,STORES CONFIG Switch,CAT III,SimCATIII,,Y
+HMCS,HMSC Knob,PUSH,SimHmsOn,,Y
+HUD,Altitude Switch,AUTO,SimHUDAltAuto,,Y
+HUD,Altitude Switch,BARO,SimHUDAltBaro,,Y
+HUD,Altitude Switch,RADAR,SimHUDAltRadar,,Y
+HUD,Brightness Switch,AUTO BRT,SimHUDBrtAuto,,Y
+HUD,Brightness Switch,DAY,SimHUDBrtDay,,Y
+HUD,Brightness Switch,NIG,SimHUDBrtNight,,Y
+HUD,DED Data Switch,DED,SimHUDDEDDED,,Y
+HUD,DED Data Switch,OFF,SimHUDDEDOff,,Y
+HUD,DED Data Switch,PFL,SimHUDDEDPFL,,Y
+HUD,DEPR RET Switch,OFF,SimReticleOff,,Y
+HUD,DEPR RET Switch,PRI,SimReticlePri,,Y
+HUD,DEPR RET Switch,STBY,SimReticleStby,,Y
+HUD,FPM Switch,ATT/FPM,SimPitchLadderATTFPM,,Y
+HUD,FPM Switch,FPM,SimPitchLadderFPM,,Y
+HUD,FPM Switch,OFF,SimPitchLadderOff,,Y
+HUD,Scales Switch,OFF,SimScalesOff,,Y
+HUD,Scales Switch,VAH,SimScalesVAH,,Y
+HUD,Scales Switch,VV/VAH,SimScalesVVVAH,,Y
+HUD,Velocity Switch,CAS,SimHUDVelocityCAS,,Y
+HUD,Velocity Switch,GND SPD,SimHUDVelocityGND,,Y
+HUD,Velocity Switch,TAS,SimHUDVelocityTAS,,Y
+ICE,ENGINE Switch,AUTO,SimAntiIceMid,,Y
+ICE,ENGINE Switch,OFF,SimAntiIceDown,,Y
+ICE,ENGINE Switch,ON,SimAntiIceUp,,Y
+ICE,IFF UHF,LOWER,SimAntennaSelectDown,,Y
+ICE,IFF UHF,NORM,SimAntennaSelectMid,,Y
+ICE,IFF UHF,UPPER,SimAntennaSelectUp,,Y
+ICP,0-M-SEL Button,Push,SimICPZERO,,Y
+ICP,1-ILS Button,Push,SimICPTILS,,Y
+ICP,2-ALOW Button,Push,SimICPALOW,,Y
+ICP,A-A Button,Push,SimICPAA,,Y
+ICP,A-G Button,Push,SimICPAG,,Y
+ICP,3 Button,Push,SimICPTHREE,,Y
+ICP,4-STPT Button,Push,SimICPStpt,,Y
+ICP,5-CRUS Button,Push,SimICPCrus,,Y
+ICP,6-TIME Button,Push,SimICPSIX,,Y
+ICP,7-MARK Button,Push,SimICPMark,,Y
+ICP,8-FIX Button,Push,SimICPEIGHT,,Y
+ICP,9-A-CAL Button,Push,SimICPNINE,,Y
+ICP,BRT Wheel,CCW,SimBrtWheelDn,,Y
+ICP,BRT Wheel,CW,SimBrtWheelUp,,Y
+ICP,COM1 Button,Push,SimICPCom1,,Y
+ICP,COM2 Button,Push,SimICPCom2,,Y
+ICP,DCS DOWN,Push,SimICPDEDDOWN,,Y
+ICP,DCS RTN (Left),Push,SimICPResetDED,,Y
+ICP,DCS SEQ (Right),Push,SimICPDEDSEQ,,Y
+ICP,DCS UP,Push,SimICPDEDUP,,Y
+ICP,DEPR RET Wheel,CCW,SimRetDn,,Y
+ICP,DEPR RET Wheel,CW,SimRetUp,,Y
+ICP,DRIFT C/O Switch,NORM,SimDriftCOOff,,Y
+ICP,DRIFT C/O Switch,ON,SimDriftCOOn,,Y
+ICP,DRIFT C/O Switch,WARN RESET,SimWarnReset,,Y
+ICP,ENTER Button,Push,SimICPEnter,,Y
+ICP,FLIR,WX Mode,SimSetWX,,Y
+ICP,FLIR Rocker,Level Down,SimFlirLevelDown,,Y
+ICP,FLIR Rocker,Level Up,SimFlirLevelUp,,Y
+ICP,IFF Button,Push,SimICPIFF,,Y
+ICP,LIST Button,Push,SimICPLIST,,Y
+ICP,NEXT Button,Push,SimICPNext,,Y
+ICP,PREVIOUS Button,Push,SimICPPrevious,,Y
+ICP,RCL Button,Push,SimICPCLEAR,,Y
+ICP,SYM Wheel,CW,SimHUDOn,,Y
+ICP,SYM Wheel,CCW,SimHUDOff,,Y
+INSTR,MODE Knob,ILS/NAV,SimHSIIlsNav,,Y
+INSTR,MODE Knob,ILS/TCN,SimHSIIlsTcn,,Y
+INSTR,MODE Knob,NAV,SimHSINav,,Y
+INSTR,MODE Knob,TCN,SimHSITcn,,Y
+LEFT WALL,CANOPY,Close,AFCanopyDec,,Y
+LEFT WALL,CANOPY,Open,AFCanopyInc,,Y
+LEFT WALL,CANOPY,Stop,AFCanopyStop,,Y
+LEFT WALL,SLAP Switch (ECM PGRM # 5),SimSlapSwitch,,Y
+LEFT WALL,SPIDER,Lock,AFCanopyLock,,Y
+LEFT WALL,SPIDER,Unlock,AFCanopyUnlock,,Y
+LMFD,GAIN Button,DOWN,SimRadarGainDown,,Y
+LMFD,GAIN Button,UP,SimRadarGainUp,,Y
+LMFD,OSB-1 Button,Push,SimCBEOSB_1L,,Y
+LMFD,OSB-10 Button,Push,SimCBEOSB_10L,,Y
+LMFD,OSB-11 Button,Push,SimCBEOSB_11L,,Y
+LMFD,OSB-12 Button,Push,SimCBEOSB_12L,,Y
+LMFD,OSB-13 Button,Push,SimCBEOSB_13L,,Y
+LMFD,OSB-14 Button,Push,SimCBEOSB_14L,,Y
+LMFD,OSB-15 Button,Push,SimCBEOSB_15L,,Y
+LMFD,OSB-16 Button,Push,SimCBEOSB_16L,,Y
+LMFD,OSB-17 Button,Push,SimCBEOSB_17L,,Y
+LMFD,OSB-18 Button,Push,SimCBEOSB_18L,,Y
+LMFD,OSB-19 Button,Push,SimCBEOSB_19L,,Y
+LMFD,OSB-2 Button,Push,SimCBEOSB_2L,,Y
+LMFD,OSB-20 Button,Push,SimCBEOSB_20L,,Y
+LMFD,OSB-3 Button,Push,SimCBEOSB_3L,,Y
+LMFD,OSB-4 Button,Push,SimCBEOSB_4L,,Y
+LMFD,OSB-5 Button,Push,SimCBEOSB_5L,,Y
+LMFD,OSB-6 Button,Push,SimCBEOSB_6L,,Y
+LMFD,OSB-7 Button,Push,SimCBEOSB_7L,,Y
+LMFD,OSB-8 Button,Push,SimCBEOSB_8L,,Y
+LMFD,OSB-9 Button,Push,SimCBEOSB_9L,,Y
+MAIN,Altimeter Pressure Knob,CCW,SimAltPressDec,,Y
+MAIN,Altimeter Pressure Knob,CW,SimAltPressInc,,Y
+MAIN,HSI CRS Knob,CCW,SimHsiCourseDec,,Y
+MAIN,HSI CRS Knob,CW,SimHsiCourseInc,,Y
+MAIN,HSI HDG Knob,CCW,SimHsiHeadingDec,,Y
+MAIN,HSI HDG Knob,CW,SimHsiHeadingInc,,Y
+MISC,LASER Switch,ARM,SimLaserArmOn,,Y
+MISC,LASER Switch,OFF,SimLaserArmOff,,Y
+MISC,MASTER ARM Switch,OFF,SimSafeMasterArm,,Y
+MISC,MASTER ARM Switch,ON,SimArmMasterArm,,Y
+MISC,MASTER ARM Switch,SIM,SimSimMasterArm,,Y
+MISC,PITCH Switch,A/P OFF,SimRightAPMid,,Y
+MISC,PITCH Switch,ALT HOLD,SimRightAPUp,,Y
+MISC,PITCH Switch,ATT HOLD,SimRightAPDown,,Y
+MISC,RF Switch,NORM,SimRFNorm,,Y
+MISC,RF Switch,QUIET,SimRFQuiet,,Y
+MISC,RF Switch,SILENT,SimRFSilent,,Y
+MISC,ROLL Switch,ATT HOLD,SimLeftAPMid,,Y
+MISC,ROLL Switch,HDG SEL,SimLeftAPUp,,Y
+MISC,ROLL Switch,STRG SEL,SimLeftAPDown,,Y
+MPO,MANUAL PITCH Switch,Hold,SimMPO,,Y
+OXY,Setting 2,OFF (Pilot breathing),SimOxySupplyOff,,Y
+OXY,Setting 2,ON (Pilot breathing),SimOxySupplyOn,,Y
+QTY,EXT FUEL TRANS Switch,NORM,SimFuelTransNorm,,Y
+QTY,EXT FUEL TRANS Switch,WING FIRST,SimFuelTransWing,,Y
+QTY,FUEL QTY SEL Knob,EXT CTR,SimFuelSwitchCenterExt,,Y
+QTY,FUEL QTY SEL Knob,EXT WING,SimFuelSwitchWingExt,,Y
+QTY,FUEL QTY SEL Knob,INT WING,SimFuelSwitchWingInt,,Y
+QTY,FUEL QTY SEL Knob,NORM,SimFuelSwitchNorm,,Y
+QTY,FUEL QTY SEL Knob,RSVR,SimFuelSwitchResv,,Y
+QTY,FUEL QTY SEL Knob,TEST,SimFuelSwitchTest,,Y
+RMFD,OSB-1 Button,Push,SimCBEOSB_1R,,Y
+RMFD,OSB-10 Button,Push,SimCBEOSB_10R,,Y
+RMFD,OSB-11 Button,Push,SimCBEOSB_11R,,Y
+RMFD,OSB-12 Button,Push,SimCBEOSB_12R,,Y
+RMFD,OSB-13 Button,Push,SimCBEOSB_13R,,Y
+RMFD,OSB-14 Button,Push,SimCBEOSB_14R,,Y
+RMFD,OSB-15 Button,Push,SimCBEOSB_15R,,Y
+RMFD,OSB-16 Button,Push,SimCBEOSB_16R,,Y
+RMFD,OSB-17 Button,Push,SimCBEOSB_17R,,Y
+RMFD,OSB-18 Button,Push,SimCBEOSB_18R,,Y
+RMFD,OSB-19 Button,Push,SimCBEOSB_19R,,Y
+RMFD,OSB-2 Button,Push,SimCBEOSB_2R,,Y
+RMFD,OSB-20 Button,Push,SimCBEOSB_20R,,Y
+RMFD,OSB-3 Button,Push,SimCBEOSB_3R,,Y
+RMFD,OSB-4 Button,Push,SimCBEOSB_4R,,Y
+RMFD,OSB-5 Button,Push,SimCBEOSB_5R,,Y
+RMFD,OSB-6 Button,Push,SimCBEOSB_6R,,Y
+RMFD,OSB-7 Button,Push,SimCBEOSB_7R,,Y
+RMFD,OSB-8 Button,Push,SimCBEOSB_8R,,Y
+RMFD,OSB-9 Button,Push,SimCBEOSB_9R,,Y
+RWR,Brightness Knob,CCW,SimRWRBrightnessDown,,Y
+RWR,Brightness Knob,CW,SimRWRBrightnessUp,,Y
+SEAT,EJECT Handle,Hold For Eject,SimEject,,Y
+SEAT,Safety Lever,Armed,SimSeatOn,,Y
+SEAT,Safety Lever,Locked,SimSeatOff,,Y
+SNSR,FCR Switch,OFF,SimFCROff,,Y
+SNSR,FCR Switch,ON,SimFCROn,,Y
+SNSR,LEFT HDPT Switch,OFF,SimLeftHptOff,,Y
+SNSR,LEFT HDPT Switch,ON,SimLeftHptOn,,Y
+SNSR,RDR ALT Switch,OFF,SimRALTOFF,,Y
+SNSR,RDR ALT Switch,ON,SimRALTON,,Y
+SNSR,RDR ALT Switch,STDBY,SimRALTSTDBY,,Y
+SNSR,RIGHT HDPT Switch,OFF,SimRightHptOff,,Y
+SNSR,RIGHT HDPT Switch,ON,SimRightHptOn,,Y
+TEST,EPU/GEN Switch,Hold,SimEpuGenTest,,Y
+TEST,FIRE & OHEAT DETECT Button,Hold,SimOverHeat,,Y
+TEST,FLCS PWR TEST Switch,Hold,SimFlcsPowerTest,,Y
+TEST,MAL & IND LTS Button,Hold,SimMalIndLights,,Y
+TEST,MAL & IND LTS Button,Release,SimMalIndLightsOFF,,Y
+TEST,OXY QTY Switch,Hold,SimOBOGSBit,,Y
+TEST,PROBE HEAT Switch,OFF,SimProbeHeatOff,,Y
+TEST,PROBE HEAT Switch,ON,SimProbeHeatOn,,Y
+TEST,PROBE HEAT Switch,TEST,SimProbeHeatTest,,Y
+TRIM,PITCH TRIM Wheel,NOSE DN,SimTrimNoseDown,,Y
+TRIM,PITCH TRIM Wheel,NOSE UP,SimTrimNoseUp,,Y
+TRIM,ROLL TRIM Wheel,L WING DN,SimTrimRollLeft,,Y
+TRIM,ROLL TRIM Wheel,R WING DN,SimTrimRollRight,,Y
+TRIM,TRIM/AP DISC Switch,DISC,SimTrimAPDISC,,Y
+TRIM,TRIM/AP DISC Switch,NORM,SimTrimAPNORM,,Y
+TRIM,YAW TRIM Knob,L,SimTrimYawLeft,,Y
+TRIM,YAW TRIM Knob,R,SimTrimYawRight,,Y
+TWA,POWER Button - Toggle,Off,SimRwrPower,,Y
+TWP,HANDOFF,Push,SimRWRHandoff,,Y
+TWP,MISSILE LAUNCH,Push,SimRWRLaunch,,Y
+TWP,SYS TEST,Push,SimRWRSysTest,,Y
+TWP,TGT SEP,Push,SimRWRSetTargetSep,,Y
+UHF,FUNCTION Knob,BOTH,SimBupUhfBoth,,Y
+UHF,FUNCTION Knob,MAIN,SimBupUhfMain,,Y
+UHF,FUNCTION Knob,OFF,SimBupUhfOff,,Y
+UHF,MODE Knob,GRD,SimBupUhfGuard,,Y
+UHF,MODE Knob,MNL,SimBupUhfManual,,Y
+UHF,MODE Knob,PRESET,SimBupUhfPreset,,Y
+UHF,PRESET CHANNEL Knob,Cycle Up,SimCycleRadioChannel,,Y
+UHF,PRESET CHANNEL Knob,Cycle Down,SimDecRadioChannel,,Y
+UHF,A-3-2-T Rotary X**.***,Step Up,SimBupUhfFreq1Inc,,Y
+UHF,A-3-2-T Rotary X**.***,Step Down,SimBupUhfFreq1Dec,,Y
+UHF,Manual Frequency *X*.***,Cycle Up,SimBupUhfFreq2Inc,,Y
+UHF,Manual Frequency *X*.***,Cycle Down,SimBupUhfFreq2Dec,,Y
+UHF,Manual Frequency **X.***,Cycle Up,SimBupUhfFreq3Inc,,Y
+UHF,Manual Frequency **X.***,Cycle Down,SimBupUhfFreq3Dec,,Y
+UHF,Manual Frequency ***.X**,Cycle Up,SimBupUhfFreq4Inc,,Y
+UHF,Manual Frequency ***.X**,Cycle Down,SimBupUhfFreq4Dec,,Y
+UHF,Manual Frequency ***.*XX,Cycle Up,SimBupUhfFreq5Inc,,Y
+UHF,Manual Frequency ***.*XX,Cycle Down,SimBupUhfFreq5Dec,,Y
+UHF,VOL Knob,CCW,OTWBalanceIVCvsAIDown,,Y
+UHF,VOL Knob,CW,OTWBalanceIVCvsAIUp,,Y
+ZERO,VMS Switch,INHIBIT,SimVMSOff,,Y
+ZERO,VMS Switch,ON,SimVMSOn,,Y

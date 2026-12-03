@@ -1,0 +1,14 @@
+{
+  "name": "IndicatorReceiver",
+  "version": "1.0.0",
+  "description": "Unified CAN message reception and routing for F-16 cockpit indicator panels. Supports handler registration, automatic backlight control, and FreeRTOS tasking.",
+  "keywords": "can, canbus, twai, indicator, led, display",
+  "authors": [
+    {
+      "name": "Viper Pit Project"
+    }
+  ],
+  "dependencies": [],
+  "frameworks": "arduino",
+  "platforms": "espressif32"
+}
