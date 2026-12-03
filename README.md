@@ -20,7 +20,7 @@ This project provides bidirectional integration between flight simulators and ph
   - The collector sends the indicator data via usb serial as a json structure to the esp32 master, which then puts the data on the can bus with no post processing. The master is a simple proxy
   - Each panel/guage listens on the CAN bus for data that it cares about (by address) and drives the steppers/lights etc in that panel accordingly. 
   - This is an open loop system where the collector and master just broadcast indicator data from the sim and the panels recieve it and react. The collector runs at 10 Hz and sends changes immediately while re-sending all data every 5 seconds. 
-  - The master runs this process on Core 1
+  - The master runs this process as a task on Core 1
 
 **🎮 Switch Integration:** `Console Panel Switches` → `CAN Bus` → `ESP32 Master` → `I2C Bus` → `Raspberry Pi Pico` → `USB HID Joystick Emulation` → `Windows` → `BMS or DCS via joystick mapping`
   - The ESP32 in each panel polls each GPIO pin for switch positions and pushes switch position data to the can bus. Generally a switch panel uses a single CAN address (with 64 bits) to hold all switch position. All switch positions from the panel are sent immediately when any button switch position changes and periodically to keep things in sync
@@ -28,10 +28,9 @@ This project provides bidirectional integration between flight simulators and ph
   - The master sends button presses are sent to the correct Pico over an I2C mux. The picos must respond with an ACK that the button press has been recieved else the master will re-try. The picos will hold a button pressed until they get a signal that the button state has changed 
   - The Picos are connected to the computer via USB. 
   - Switch positions are the lowest CAN addresses which are the highest priority on the bus. The keeps our rotary encoder response snappy!
-  - The master runs this process on Core 2
+  - The master runs this process as a second task on Core 1 (Core 0 is reserved for WiFi)
 
-![architecture](docs/architecture.drawio.png)
-[docs/architecture.drawio](docs/architecture.drawio)
+![Data flow between the sim and the panels](docs/data-flow.png)
 
 ## Quick Start
 
@@ -74,7 +73,7 @@ Viper Pit Data Collector - CAN Bus Integration
 options:
   -h, --help            show this help message and exit
   -p PORT, --port PORT  Serial port for ESP32 master (default: COM17)
-  -b BAUD, --baud BAUD  Baud rate (default: 115200)
+  -b BAUD, --baud BAUD  Baud rate (default: 921600 - must match Serial.begin() in master.cpp)
   -s {bms,dcs}, --sim {bms,dcs}
                         Flight simulator: bms (Falcon BMS); dcs is not yet implemented (default: bms)
   -d ADDR, --debug-filter ADDR
@@ -121,7 +120,6 @@ options:
 - [lib/CANMessages/viper.h](lib/CANMessages/viper.h) - Auto-generated C structs and pack/unpack functions from DBC file
 - [lib/CANMessages/viper_helpers.h](lib/CANMessages/viper_helpers.h) - `VIPER_FIELD()` macro for IntelliSense-friendly field pointers
 - [scripts/generate_can_code.py](scripts/generate_can_code.py) - Script to regenerate C code from DBC (uses cantools)
-- [lib/CANAddresses.h](lib/CANAddresses.h) - Legacy CAN address allocation reference (being phased out in favor of DBC)
 - [include/SwitchRouting.h](include/SwitchRouting.h) - Maps CAN addresses to Pico joystick button ranges
 - [scripts/validate_switch_routing.py](scripts/validate_switch_routing.py) - Validates routing config against DBC (run `make validate-routing`)
 
@@ -221,8 +219,8 @@ public:
     }
 
     int packMessage(uint8_t* buffer, size_t maxLength) override {
-        int result = viper_cnsl_rt_my_panel_pack(buffer, &_msg, maxLength);
-        return (result == 0) ? VIPER_CNSL_RT_MY_PANEL_LENGTH : -1;
+        // Returns the length on success, negative on error
+        return viper_cnsl_rt_my_panel_pack(buffer, &_msg, maxLength);
     }
 };
 
@@ -309,7 +307,7 @@ uv run deploy_ota.py -s -y
 
 ### For New Indicators
 
-2. See/Update [lib/CANAddresses.h](lib/CANAddresses.h) to determine the can address that will be used for indicators on panel
+2. See/Update [viper-pit-canbus.dbc](viper-pit-canbus.dbc) to determine the can address that will be used for indicators on panel
 1. Review `FlightData.h` from Falcon BMS and/or [collector/bms_flight_data.py](collector/bms_flight_data.py) to see what data is available for driving panel
 3. Create a collector model for the new panel [collector/models/<panel_name>.py](collector/models/) that defines the can bus data structure for the sim data
 6. Create/Update include/<panel_name>_map.cpp with code to read CAN data from bus and activate indicators on using the same structure as is sent above
@@ -349,13 +347,13 @@ ESP32-S3 Master (GPIO13/14)
 
 ## CAN Bus Address Allocation
 
-**All CAN addresses are defined in [lib/CANAddresses.h](lib/CANAddresses.h) - the single source of truth.**
+**All CAN addresses are defined in [viper-pit-canbus.dbc](viper-pit-canbus.dbc) - the single source of truth.**
 
 This file contains the complete address map with detailed documentation. Key concepts:
 
 ### Address Space Organization
 
-The CAN bus uses prioritized address ranges (lower addresses = higher priority). See [lib/CANAddresses.h](lib/CANAddresses.h) for the difinitive source of CAN addresses
+The CAN bus uses prioritized address ranges (lower addresses = higher priority). See [viper-pit-canbus.dbc](viper-pit-canbus.dbc) for the difinitive source of CAN addresses
 
 - `0x001-0x0FF`: Switches (panels → master)
 - `0x100-0x3FF`: LED indicators (master → panels)
@@ -364,27 +362,11 @@ The CAN bus uses prioritized address ranges (lower addresses = higher priority).
 - `0x600-0x6FF`: Display data (master → panels)
 - `0x700-0x7FF`: System configuration (master → panels)
 
-### Naming Convention
+### Frame IDs
 
-Constants follow a naming prefix system for clarity:
+The generated code has a frame ID constant for each message, such as `VIPER_CNSL_RT_LIGHTING_FRAME_ID` (0x012) and `VIPER_FUEL_QTY_FRAME_ID` (0x415). Use these rather than writing addresses by hand.
 
-- `CAN_SW_*` - Switch data (e.g., `CAN_SW_CNSL_RT_LIGHT_AIR`)
-- `CAN_IND_*` - LED indicators (e.g., `CAN_IND_CAUTION_PANEL`)
-- `CAN_GA_*` - Analog gauges (e.g., `CAN_GA_CNSL_RT_FUEL_QTY`)
-- `CAN_DISP_*` - Display data (e.g., `CAN_DISP_DED_LINE1`)
-- `CAN_SYS_*` - System config (e.g., `CAN_SYS_LIGHTING`)
-
-**Example usage:**
-
-```cpp
-// Panel header references centralized address
-#define PANEL_CAN_ADDR CAN_SW_CNSL_RT_LIGHT_AIR  // 0x012
-
-// Firmware uses the constant
-BMSConfig::sendTWAI(CAN_GA_CNSL_RT_FUEL_QTY, data, 6);
-```
-
-For complete address listings and detailed documentation, see [lib/CANAddresses.h](lib/CANAddresses.h).
+For complete address listings and detailed documentation, see [viper-pit-canbus.dbc](viper-pit-canbus.dbc).
 
 ## License
 
