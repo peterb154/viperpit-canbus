@@ -8,7 +8,7 @@
  *   L - Previous LED (Lower)
  *
  * Hardware:
- *   - LED Data Pin: GPIO10
+ *   - LED Data Pin: GPIO14
  *   - LED Type: WS2812B/NeoPixel
  */
 
@@ -16,8 +16,8 @@
 #include <Adafruit_NeoPixel.h>
 
 // LED Configuration
-#define LED_PIN 10
-#define NUM_LEDS 250  // Adjust based on your strip length (200+ LEDs)
+#define LED_PIN 14
+#define NUM_LEDS 159  // Adjust based on your strip length
 #define BRIGHTNESS 50  // 0-255
 
 Adafruit_NeoPixel strip(NUM_LEDS, LED_PIN, NEO_GRB + NEO_KHZ800);
@@ -33,7 +33,7 @@ void setup() {
     delay(1000);
 
     Serial.println("\n\n=== Master Caution Panel LED Mapper ===");
-    Serial.println("LED Data Pin: GPIO10");
+    Serial.println("LED Data Pin: GPIO14");
     Serial.printf("Total LEDs: %d\n", NUM_LEDS);
     Serial.println("\nControls:");
     Serial.println("  H - Next LED (Higher)");
